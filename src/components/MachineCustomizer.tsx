@@ -80,27 +80,27 @@ export default function MachineCustomizer() {
         </div>
 
         <div className="flex items-center justify-center">
-          <div className="glass-card rounded-2xl p-8 w-full border-t border-l border-white/20 shadow-2xl bg-white/5 backdrop-blur-xl relative">
+          <div className="rounded-2xl p-8 w-full border border-white/20 shadow-2xl bg-brand-graphite/80 backdrop-blur-xl relative">
              <div className="absolute top-4 right-4 text-xs font-mono text-brand-cyan px-2 py-1 border border-brand-cyan/30 rounded bg-brand-cyan/10">ライブプレビュー</div>
              
-             <h3 className="text-sm font-bold text-brand-white/50 mb-1 tracking-wider uppercase">おすすめモデル</h3>
-             <p className="text-3xl font-bold text-white mb-6 bg-clip-text text-transparent bg-gradient-to-r from-brand-cyan to-white">{getMachineName()}</p>
+             <h3 className="text-sm font-bold text-brand-white/85 mb-1 tracking-wider uppercase">おすすめモデル</h3>
+             <p className="text-3xl font-bold text-brand-cyan mb-6">{getMachineName()}</p>
              
              <div className="space-y-4">
                 <div className="flex justify-between items-center border-b border-white/10 pb-3">
-                  <span className="text-sm text-brand-white/70">設置環境</span>
+                  <span className="text-sm text-brand-white/85">設置環境</span>
                   <span className="font-medium text-white">{machine}</span>
                 </div>
                 <div className="flex justify-between items-center border-b border-white/10 pb-3">
-                  <span className="text-sm text-brand-white/70">決済対応</span>
+                  <span className="text-sm text-brand-white/85">決済対応</span>
                   <span className="font-medium text-white">{payment}</span>
                 </div>
                 <div className="flex justify-between items-center border-b border-white/10 pb-3">
-                  <span className="text-sm text-brand-white/70">最適化AIモジュール</span>
+                  <span className="text-sm text-brand-white/85">最適化AIモジュール</span>
                   <span className="font-medium text-white">{category}特化型</span>
                 </div>
                 <div className="flex justify-between items-center border-b border-white/10 pb-3">
-                  <span className="text-sm text-brand-white/70">在庫管理 (IoT)</span>
+                  <span className="text-sm text-brand-white/85">在庫管理 (IoT)</span>
                   <span className="font-medium text-brand-cyan flex items-center">
                     <span className="w-2 h-2 rounded-full bg-brand-cyan animate-pulse mr-2"></span>
                     リアルタイム監視

@@ -5,7 +5,7 @@ export default function AboutPage() {
         <h1 className="text-4xl font-bold text-brand-navy mb-8">企業情報</h1>
         
         <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mb-8">
-          <h2 className="text-2xl font-bold text-brand-navy mb-4 border-b pb-2">Mission</h2>
+          <h2 className="text-2xl font-bold text-brand-navy mb-4 border-b pb-2">ミッション</h2>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
             「すべての場所に、最適な利便性を」
           </p>
@@ -20,7 +20,7 @@ export default function AboutPage() {
             <tbody className="divide-y">
               <tr>
                 <th className="py-4 text-gray-600 font-medium w-1/3">会社名</th>
-                <td className="py-4 text-gray-900">株式会社 未来自販機 (Mirai Jihanki Inc.)</td>
+                <td className="py-4 text-gray-900">株式会社 未来自販機</td>
               </tr>
               <tr>
                 <th className="py-4 text-gray-600 font-medium">設立</th>
